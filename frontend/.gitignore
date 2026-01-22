@@ -1,0 +1,48 @@
+# dependencies
+node_modules/
+
+# production
+build/
+dist/
+
+# misc
+.DS_Store
+.env
+.env.local
+.env.development
+.env.production
+
+# local logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# test coverage
+coverage/
+
+# OS generated files
+Thumbs.db
+
+# Optional lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Typescript cache
+*.tsbuildinfo
+
+# Storybook files
+out/
+storybook-static/
+
+# Others
+debug/
+tmp/
+temp/
+
